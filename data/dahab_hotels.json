@@ -1,0 +1,1112 @@
+[
+ {
+  "name": "Charlie's House",
+  "description": "Relaxed budget camp in middle of town close to the beach. With nice big central garden with lots of places to chill. The staff is friendly and the rooms are clean. It is possible to volunteer for 3 hours a day in exchange for accommodation.",
+  "address": "Lighthouse Rd",
+  "phone": "+20 1225745034",
+  "email": "nileraptor_51@yahoo.com",
+  "website": "https://m.facebook.com/CH.DAHAB/",
+  "latitude": 28.49295,
+  "longitude": 34.515861,
+  "price_range": "Dorm LE50 Single Room LE100 Double Room LE150",
+  "images": [
+   "assets/images/charlie_s_house_1.jpg",
+   "assets/images/charlie_s_house_2.jpg",
+   "assets/images/charlie_s_house_3.jpg"
+  ],
+  "sources": {
+   "description": "en.wikivoyage.org/wiki/Dahab (CC BY-SA)",
+   "coordinates": "openstreetmap.org",
+   "phone": "en.wikivoyage.org/wiki/Dahab",
+   "email": "en.wikivoyage.org/wiki/Dahab",
+   "website_check": "failed: HTTPError",
+   "images": "hostelworld guest photos (show a guest, replace if she prefers); URLs checked 2026-12-08"
+  },
+  "amenities": [
+   "Near the beach",
+   "Garden"
+  ],
+  "type": "Camp"
+ },
+ {
+  "name": "Sindbad Camp",
+  "description": "Simple accommodation in clean friendly place, very central, seven of the 30 rooms have their own shower and toilet.",
+  "address": "Lighthouse Rd",
+  "phone": null,
+  "email": "sindbaddahab@gmail.com",
+  "website": "https://www.sindbaddahab.com",
+  "latitude": 28.4998873,
+  "longitude": 34.5201841,
+  "price_range": "Double (room only) LE240",
+  "images": [
+   "assets/images/sindbad_camp_1.jpg",
+   "assets/images/sindbad_camp_2.jpg",
+   "assets/images/sindbad_camp_3.jpg"
+  ],
+  "sources": {
+   "description": "en.wikivoyage.org/wiki/Dahab (CC BY-SA)",
+   "coordinates": "openstreetmap.org",
+   "phone": "en.wikivoyage.org/wiki/Dahab",
+   "email": "en.wikivoyage.org/wiki/Dahab",
+   "images": "hotel website; URLs checked 2026-12-08"
+  },
+  "amenities": [
+   "Wi-Fi",
+   "Beachfront",
+   "Restaurant",
+   "Snorkeling"
+  ],
+  "type": "Camp"
+ },
+ {
+  "name": "Oasis Fighting Kangaroo",
+  "description": "Clean basic accommodation in the middle of the beach strip.",
+  "address": "El Masbat St",
+  "phone": "+20 1019466698",
+  "email": "info@oasisfightingkangaroo.com",
+  "website": "http://oasisdahab.com",
+  "latitude": 28.4983281,
+  "longitude": 34.516364,
+  "price_range": "B&B double LE450",
+  "images": [
+   "assets/images/oasis_fighting_kangaroo_1.jpg",
+   "assets/images/oasis_fighting_kangaroo_2.jpg",
+   "assets/images/oasis_fighting_kangaroo_3.jpg"
+  ],
+  "sources": {
+   "description": "en.wikivoyage.org/wiki/Dahab (CC BY-SA)",
+   "coordinates": "openstreetmap.org",
+   "phone": "en.wikivoyage.org/wiki/Dahab",
+   "email": "en.wikivoyage.org/wiki/Dahab",
+   "images": "travala listing; URLs checked 2026-12-08"
+  },
+  "amenities": [],
+  "type": "Hotel"
+ },
+ {
+  "name": "Penguin Village",
+  "description": "A well-run 30-room hotel on the south stretch of promenade, with a good restaurant and dive center. Popular with 20-30-some travelers.",
+  "address": "13 Mashraba St",
+  "phone": "+20 1025955008",
+  "email": "info@penguinvillagedahab.com",
+  "website": "https://penguinvillagedahab.com/",
+  "latitude": 28.4904474,
+  "longitude": 34.5159182,
+  "price_range": "Dorm LE100, double (room only) from LE150",
+  "images": [
+   "assets/images/penguin_village_1.jpg",
+   "assets/images/penguin_village_2.jpg",
+   "assets/images/penguin_village_3.jpg"
+  ],
+  "sources": {
+   "description": "en.wikivoyage.org/wiki/Dahab (CC BY-SA)",
+   "coordinates": "nominatim:hotel",
+   "phone": "en.wikivoyage.org/wiki/Dahab",
+   "email": "wikivoyage + hotel website (match)",
+   "images": "hotel website; URLs checked 2026-12-08"
+  },
+  "amenities": [
+   "Dive center",
+   "Diving trips",
+   "Restaurant",
+   "Sea view",
+   "Snorkeling"
+  ],
+  "type": "Hotel"
+ },
+ {
+  "name": "4S Hotel",
+  "description": "21 self-catering studios, pool, restaurant.",
+  "address": "Peace Rd",
+  "phone": "+20 69 3642890",
+  "email": null,
+  "website": "http://www.4shoteldahab.com",
+  "latitude": 28.4895014,
+  "longitude": 34.5110428,
+  "price_range": "Double LE500",
+  "images": [
+   "assets/images/4s_hotel_1.jpg",
+   "assets/images/4s_hotel_2.jpg",
+   "assets/images/4s_hotel_3.jpg"
+  ],
+  "sources": {
+   "description": "en.wikivoyage.org/wiki/Dahab (CC BY-SA)",
+   "coordinates": "openstreetmap.org",
+   "phone": "en.wikivoyage.org/wiki/Dahab",
+   "email": "en.wikivoyage.org/wiki/Dahab",
+   "images": "hotel website; URLs checked 2026-12-08"
+  },
+  "amenities": [
+   "Pool",
+   "Diving trips",
+   "Restaurant",
+   "Bar",
+   "Garden",
+   "Kitchen",
+   "Laundry",
+   "Spa"
+  ],
+  "type": "Hotel"
+ },
+ {
+  "name": "Alf Leila Boutique Hotel",
+  "description": "Simple hotel, rooms are en suite with a/c. Some arrivals have found only a locked gate and no response from within.",
+  "address": "El Fanar St",
+  "phone": "+20 1019484804",
+  "email": null,
+  "website": null,
+  "latitude": 28.500169,
+  "longitude": 34.516056,
+  "price_range": null,
+  "images": [
+   "assets/images/alf_leila_boutique_hotel_1.jpg",
+   "assets/images/alf_leila_boutique_hotel_2.jpg",
+   "assets/images/alf_leila_boutique_hotel_3.jpg"
+  ],
+  "sources": {
+   "description": "en.wikivoyage.org/wiki/Dahab (CC BY-SA)",
+   "coordinates": "openstreetmap.org",
+   "phone": "en.wikivoyage.org/wiki/Dahab",
+   "email": "en.wikivoyage.org/wiki/Dahab",
+   "images": "trip.com listing; URLs checked 2026-12-08"
+  },
+  "amenities": [
+   "Air conditioning",
+   "Private bathroom"
+  ],
+  "type": "Hotel"
+ },
+ {
+  "name": "Alaska Camp and Hotel",
+  "description": "Budget hotel next to the bridge in the center of Dahab. Central courtyard with Bedouin seating area. Free wifi. Clean, en-suite rooms. They went through a bad patch in mid-2019 but appear to be well-managed since.",
+  "address": "El Masbat St",
+  "phone": "+20 69 3641004",
+  "email": null,
+  "website": "http://www.dahabescape.com",
+  "latitude": 28.4969159,
+  "longitude": 34.5165539,
+  "price_range": "Double (room only) LE500",
+  "images": [
+   "assets/images/alaska_camp_and_hotel_1.jpg",
+   "assets/images/alaska_camp_and_hotel_2.jpg",
+   "assets/images/alaska_camp_and_hotel_3.jpg"
+  ],
+  "sources": {
+   "description": "en.wikivoyage.org/wiki/Dahab (CC BY-SA)",
+   "coordinates": "openstreetmap.org node named 'Alaska' (name match, verify on map)",
+   "phone": "en.wikivoyage.org/wiki/Dahab",
+   "email": "en.wikivoyage.org/wiki/Dahab",
+   "website_check": "failed: HTTPError",
+   "images": "hostelworld listing; URLs checked 2026-12-08"
+  },
+  "amenities": [
+   "Wi-Fi",
+   "Garden",
+   "Private bathroom"
+  ],
+  "type": "Camp"
+ },
+ {
+  "name": "Ali Baba Hotel",
+  "description": "Simple hotel in a mixed European / Oriental style, by the promenade bridge. Minibar, sea view, balcony, and air-con.",
+  "address": "El Masbat St",
+  "phone": "+20 1027765903",
+  "email": null,
+  "website": "https://alibabahotel.net/",
+  "latitude": 28.4974157,
+  "longitude": 34.5168328,
+  "price_range": "B&B double LE450",
+  "images": [
+   "assets/images/ali_baba_hotel_1.jpg",
+   "assets/images/ali_baba_hotel_2.jpg"
+  ],
+  "sources": {
+   "description": "en.wikivoyage.org/wiki/Dahab (CC BY-SA)",
+   "coordinates": "openstreetmap.org",
+   "phone": "en.wikivoyage.org/wiki/Dahab",
+   "email": "en.wikivoyage.org/wiki/Dahab",
+   "images": "hostelworld listing; URLs checked 2026-12-08"
+  },
+  "amenities": [
+   "Air conditioning",
+   "Sea view",
+   "Balcony",
+   "Minibar"
+  ],
+  "type": "Hotel"
+ },
+ {
+  "name": "Bedouin Lodge Hotel",
+  "description": "Bedouin-owned hotel, very central, gets consistently good reviews for comfort, service and food. Simple rooms have bathroom, AC or fan. Small beach, sun roof, restaurant, dive center.",
+  "address": "El Mashraba St",
+  "phone": "+20 1156059626",
+  "email": "mail@bedouin-lodge-dahab.com",
+  "website": "http://www.bedouin-lodge-dahab.com",
+  "latitude": 28.490973,
+  "longitude": 34.5163217,
+  "price_range": "B&B double LE400",
+  "images": [
+   "assets/images/bedouin_lodge_hotel_1.jpg",
+   "assets/images/bedouin_lodge_hotel_2.jpg",
+   "assets/images/bedouin_lodge_hotel_3.jpg"
+  ],
+  "sources": {
+   "description": "en.wikivoyage.org/wiki/Dahab (CC BY-SA)",
+   "coordinates": "nominatim:hostel",
+   "phone": "hotel website, checked 2026-12-08 (wikivoyage value moved to phone_old_wikivoyage)",
+   "email": "hotel website, checked 2026-12-08",
+   "images": "hotel website; URLs checked 2026-12-08"
+  },
+  "phone_old_wikivoyage": "+20 69 3641125",
+  "amenities": [
+   "Breakfast",
+   "Air conditioning",
+   "Dive center",
+   "Diving trips",
+   "Beachfront",
+   "Restaurant",
+   "Airport transfer",
+   "Yoga"
+  ],
+  "type": "Hotel"
+ },
+ {
+  "name": "Bedouin Moon Hotel",
+  "description": "Hotel on northern beach, pool with views, pool bar and restaurant, and dive centre. En-suite sea view and mountain view rooms available.",
+  "address": "Blue Hole Road",
+  "phone": "+20 69 3640695",
+  "email": "reservations@thebedouinmoon.com",
+  "website": "http://www.thebedouinmoonhotel.com {{dead link",
+  "latitude": 28.518175,
+  "longitude": 34.510874,
+  "price_range": "B&B double LE550",
+  "images": [
+   "assets/images/bedouin_moon_hotel_1.jpg",
+   "assets/images/bedouin_moon_hotel_2.jpg",
+   "assets/images/bedouin_moon_hotel_3.jpg"
+  ],
+  "sources": {
+   "description": "en.wikivoyage.org/wiki/Dahab (CC BY-SA)",
+   "coordinates": "openstreetmap.org",
+   "phone": "en.wikivoyage.org/wiki/Dahab",
+   "email": "en.wikivoyage.org/wiki/Dahab",
+   "images": "hotel website; URLs checked 2026-12-08"
+  },
+  "amenities": [
+   "Pool",
+   "Dive center",
+   "Restaurant",
+   "Sea view",
+   "Bar",
+   "Private bathroom"
+  ],
+  "type": "Hotel"
+ },
+ {
+  "name": "Dahab Divers",
+  "description": "Clean friendly place set up for divers, with own dive shack. They also run Moses Guesthouse 50 m away.",
+  "address": "El Fanar St",
+  "phone": "+20 69 3640233",
+  "email": "dive@dahabdivers.com",
+  "website": "https://dahabdivers.com/",
+  "latitude": 28.4994765,
+  "longitude": 34.5182147,
+  "price_range": "B&B double LE720",
+  "images": [
+   "assets/images/dahab_divers_1.jpg",
+   "assets/images/dahab_divers_2.jpg",
+   "assets/images/dahab_divers_3.jpg"
+  ],
+  "sources": {
+   "description": "en.wikivoyage.org/wiki/Dahab (CC BY-SA)",
+   "coordinates": "openstreetmap.org",
+   "phone": "en.wikivoyage.org/wiki/Dahab",
+   "email": "en.wikivoyage.org/wiki/Dahab",
+   "images": "hotel website; URLs checked 2026-12-08"
+  },
+  "amenities": [
+   "Wi-Fi",
+   "Air conditioning",
+   "Pool",
+   "Dive center",
+   "Diving trips",
+   "Private bathroom",
+   "Minibar",
+   "TV"
+  ],
+  "type": "Dive centre"
+ },
+ {
+  "name": "Dahab Paradise",
+  "description": "Small pleasant hotel, peaceful and well-run.",
+  "address": "Blue Hole Rd",
+  "phone": "+20 100 700 2527",
+  "email": "info@dahabparadise.com",
+  "website": "http://www.dahabparadise.com",
+  "latitude": 28.521621,
+  "longitude": 34.5119352,
+  "price_range": "B&B double LE1,000",
+  "images": [
+   "assets/images/dahab_paradise_1.jpg",
+   "assets/images/dahab_paradise_2.jpg",
+   "assets/images/dahab_paradise_3.jpg"
+  ],
+  "sources": {
+   "description": "en.wikivoyage.org/wiki/Dahab (CC BY-SA)",
+   "coordinates": "openstreetmap.org",
+   "phone": "en.wikivoyage.org/wiki/Dahab",
+   "email": "en.wikivoyage.org/wiki/Dahab",
+   "images": "hotel website; URLs checked 2026-12-08"
+  },
+  "amenities": [
+   "Diving trips",
+   "Restaurant"
+  ],
+  "type": "Hotel"
+ },
+ {
+  "name": "Dahab Plaza Hotel",
+  "description": "Basic hotel with swimming pool and garden. All rooms have A/C, fridge, TV, bathroom/toilet.",
+  "address": "Peace Rd",
+  "phone": "+20 12 333 5235",
+  "email": "emad_sinai2004@yahoo.com",
+  "website": "https://www.parksidehotels.com/parkside-dahab-plaza-hotel/",
+  "latitude": 28.49493,
+  "longitude": 34.51518,
+  "price_range": "B&B double LE500",
+  "images": [
+   "assets/images/dahab_plaza_hotel_1.jpg",
+   "assets/images/dahab_plaza_hotel_2.jpg",
+   "assets/images/dahab_plaza_hotel_3.jpg"
+  ],
+  "sources": {
+   "description": "en.wikivoyage.org/wiki/Dahab (CC BY-SA)",
+   "coordinates": "openstreetmap.org",
+   "phone": "en.wikivoyage.org/wiki/Dahab",
+   "email": "en.wikivoyage.org/wiki/Dahab",
+   "images": "hostelworld listing; URLs checked 2026-12-08"
+  },
+  "amenities": [
+   "Air conditioning",
+   "Pool",
+   "Garden",
+   "TV",
+   "Wi-Fi"
+  ],
+  "type": "Hotel"
+ },
+ {
+  "name": "Jowhara Hotel",
+  "description": "Small basic hotel, can also arrange safaris and diving. Also has a dorm.",
+  "address": "Mashraba St",
+  "phone": "+20 69 3640079",
+  "email": null,
+  "website": "https://jowhara.com/",
+  "latitude": 28.490318,
+  "longitude": 34.5150239,
+  "price_range": "Double (room only) LE400",
+  "images": [
+   "assets/images/jowhara_hotel_1.jpg",
+   "assets/images/jowhara_hotel_2.jpg",
+   "assets/images/jowhara_hotel_3.jpg"
+  ],
+  "sources": {
+   "description": "en.wikivoyage.org/wiki/Dahab (CC BY-SA)",
+   "coordinates": "nominatim:hostel",
+   "phone": "en.wikivoyage.org/wiki/Dahab",
+   "email": "en.wikivoyage.org/wiki/Dahab",
+   "images": "hotel website; URLs checked 2026-12-08"
+  },
+  "amenities": [
+   "Wi-Fi",
+   "Air conditioning",
+   "Diving trips",
+   "Private bathroom",
+   "Safari trips",
+   "Fans"
+  ],
+  "type": "Hotel"
+ },
+ {
+  "name": "Neptune Hotel",
+  "description": "Small friendly beachfront place, consistently good reviews for comfort and cleanliness.",
+  "address": "El Masbat St",
+  "phone": "+20 1211910604",
+  "email": "info@neptunedahab.com",
+  "website": "https://neptunedahab.com",
+  "latitude": 28.4963259,
+  "longitude": 34.5166056,
+  "price_range": "Double LE650",
+  "images": [
+   "assets/images/neptune_hotel_1.jpg",
+   "assets/images/neptune_hotel_2.jpg",
+   "assets/images/neptune_hotel_3.jpg"
+  ],
+  "sources": {
+   "description": "en.wikivoyage.org/wiki/Dahab (CC BY-SA)",
+   "coordinates": "openstreetmap.org",
+   "phone": "hotel website, checked 2026-12-08 (wikivoyage value moved to phone_old_wikivoyage)",
+   "email": "wikivoyage + hotel website (match)",
+   "images": "hotel website; URLs checked 2026-12-08"
+  },
+  "phone_old_wikivoyage": "+20 69 3640569",
+  "amenities": [
+   "Breakfast",
+   "Dive center",
+   "Diving trips",
+   "Beachfront",
+   "Restaurant",
+   "Safari trips"
+  ],
+  "type": "Hotel"
+ },
+ {
+  "name": "Pearl of South Sinai",
+  "description": "Has hotel B&B and self-catering facilities, a kitchen and a washing machine. Cleanliness erratic.",
+  "address": "El Mashraba St",
+  "phone": "+20 1093711976",
+  "email": null,
+  "website": null,
+  "latitude": 28.490679,
+  "longitude": 34.515571,
+  "price_range": "B&B double LE350",
+  "images": [
+   "assets/images/pearl_of_south_sinai_1.jpg",
+   "assets/images/pearl_of_south_sinai_2.jpg",
+   "assets/images/pearl_of_south_sinai_3.jpg"
+  ],
+  "sources": {
+   "description": "en.wikivoyage.org/wiki/Dahab (CC BY-SA)",
+   "coordinates": "openstreetmap.org",
+   "phone": "en.wikivoyage.org/wiki/Dahab",
+   "email": "en.wikivoyage.org/wiki/Dahab",
+   "images": "hostelscentral listing; URLs checked 2026-12-08"
+  },
+  "amenities": [
+   "Breakfast",
+   "Kitchen",
+   "Laundry"
+  ],
+  "type": "Apartments",
+  "location_approximate": true
+ },
+ {
+  "name": "Red Sea Relax Resort",
+  "description": "Small hotel, very central opposite Lighthouse beach and dive area. Friendly, usually clean, some nearby construction noise.",
+  "address": "Lighthouse Rd",
+  "phone": "+20 1021081020",
+  "email": "info@red-sea-relax.com",
+  "website": "http://www.red-sea-relax.com/",
+  "latitude": 28.4991982,
+  "longitude": 34.5187708,
+  "price_range": "B&B double LE900",
+  "images": [
+   "assets/images/red_sea_relax_resort_1.jpg",
+   "assets/images/red_sea_relax_resort_2.jpg",
+   "assets/images/red_sea_relax_resort_3.jpg"
+  ],
+  "sources": {
+   "description": "en.wikivoyage.org/wiki/Dahab (CC BY-SA)",
+   "coordinates": "openstreetmap.org node named 'Red Sea Relax' (name match, verify on map)",
+   "phone": "hotel website, checked 2026-12-08 (wikivoyage value moved to phone_old_wikivoyage)",
+   "email": "hotel website, checked 2026-12-08",
+   "images": "hotel website; URLs checked 2026-12-08"
+  },
+  "phone_old_wikivoyage": "+20 69 3641309",
+  "amenities": [
+   "Pool",
+   "Dive center",
+   "Diving trips",
+   "Bar",
+   "Terrace",
+   "TV",
+   "Safari trips",
+   "Free water"
+  ],
+  "type": "Hotel"
+ },
+ {
+  "name": "Sheikh Ali Resort",
+  "description": "Hotel off main Peace Road, five mins walk to promenade, with 22 pool-side suites with balcony or terrace. Clean, friendly and well-run.",
+  "address": "Mashraba",
+  "phone": "+20 1271337022",
+  "email": "info@sheikhali-dahab.com",
+  "website": "http://www.sheikhali-dahab.com",
+  "latitude": 28.491632,
+  "longitude": 34.514093,
+  "price_range": "B&B double from LE1,450",
+  "images": [
+   "assets/images/sheikh_ali_resort_1.jpg",
+   "assets/images/sheikh_ali_resort_2.jpg",
+   "assets/images/sheikh_ali_resort_3.jpg"
+  ],
+  "sources": {
+   "description": "en.wikivoyage.org/wiki/Dahab (CC BY-SA)",
+   "coordinates": "openstreetmap.org",
+   "phone": "en.wikivoyage.org/wiki/Dahab",
+   "email": "wikivoyage + hotel website (match)",
+   "images": "hotel website; URLs checked 2026-12-08"
+  },
+  "amenities": [
+   "Wi-Fi",
+   "Air conditioning",
+   "Pool",
+   "Dive center",
+   "Diving trips",
+   "Bar",
+   "Terrace",
+   "Balcony"
+  ],
+  "type": "Hotel"
+ },
+ {
+  "name": "Sea Stars Apartments",
+  "description": "6 two-bedroom self-catering apartments set in a garden one block back from eel garden diving area.",
+  "address": "Off El Melal St",
+  "phone": "+20 1008695232",
+  "email": "bookings@seastarsdahab.com",
+  "website": "https://seastarsdahab.com/",
+  "latitude": 28.5078052,
+  "longitude": 34.5178213,
+  "price_range": "Appt from LE900",
+  "images": [
+   "assets/images/sea_stars_apartments_1.jpg",
+   "assets/images/sea_stars_apartments_2.jpg",
+   "assets/images/sea_stars_apartments_3.jpg"
+  ],
+  "sources": {
+   "description": "en.wikivoyage.org/wiki/Dahab (CC BY-SA)",
+   "coordinates": "openstreetmap.org",
+   "phone": "en.wikivoyage.org/wiki/Dahab",
+   "email": "en.wikivoyage.org/wiki/Dahab",
+   "website_check": "failed: HTTPError",
+   "images": "trip.com listing; URLs checked 2026-12-08"
+  },
+  "amenities": [
+   "Diving trips",
+   "Garden",
+   "Kitchen"
+  ],
+  "type": "Apartments"
+ },
+ {
+  "name": "Sheikh Salem House",
+  "description": "Small hotel in a quiet spot at the northern end of the promenade. Budget rooms with sea views and shared bathrooms or suites with air con, tv and satellite & kitchen.",
+  "address": "El Melal Street, Assalah",
+  "phone": "+20 1005063313",
+  "email": "bamurphy@me.com",
+  "website": "https://sheikhsalemhousenew.com/",
+  "latitude": 28.5061154,
+  "longitude": 34.519619,
+  "price_range": null,
+  "images": [
+   "assets/images/sheikh_salem_house_1.jpg",
+   "assets/images/sheikh_salem_house_2.jpg",
+   "assets/images/sheikh_salem_house_3.jpg"
+  ],
+  "sources": {
+   "description": "en.wikivoyage.org/wiki/Dahab (CC BY-SA)",
+   "coordinates": "openstreetmap.org",
+   "phone": "en.wikivoyage.org/wiki/Dahab",
+   "email": "en.wikivoyage.org/wiki/Dahab",
+   "images": "hotel website; URLs checked 2026-12-08"
+  },
+  "amenities": [
+   "Air conditioning",
+   "Sea view",
+   "Kitchen",
+   "TV"
+  ],
+  "type": "Hotel"
+ },
+ {
+  "name": "Star of Dahab",
+  "description": "A pleasant family-run guesthouse at the south end of the strip. Good location with restaurant and dive center.",
+  "address": "Mashraba St",
+  "phone": "+20 69 3640130",
+  "email": "starofdahab@hotmail.com",
+  "website": "https://www.starofdahab.com/",
+  "latitude": 28.489228,
+  "longitude": 34.5156789,
+  "price_range": "B&B double LE650",
+  "images": [
+   "assets/images/star_of_dahab_1.jpg",
+   "assets/images/star_of_dahab_2.jpg"
+  ],
+  "sources": {
+   "description": "en.wikivoyage.org/wiki/Dahab (CC BY-SA)",
+   "coordinates": "openstreetmap.org",
+   "phone": "en.wikivoyage.org/wiki/Dahab",
+   "email": "en.wikivoyage.org/wiki/Dahab",
+   "images": "hostelworld listing; URLs checked 2026-12-08"
+  },
+  "amenities": [
+   "Dive center",
+   "Restaurant"
+  ],
+  "type": "Hotel"
+ },
+ {
+  "name": "Blue Beach Club",
+  "description": "Clean ensuite, air conditioned rooms at reasonable prices, fresh water swimming pool; between Eel Garden and Lighthouse.",
+  "address": "Assalah, El Melal St",
+  "phone": "+20 1285010429",
+  "email": "reservations@bluebeachclub.com",
+  "website": "http://www.bluebeachclub.com",
+  "latitude": 28.5017366,
+  "longitude": 34.5205411,
+  "price_range": null,
+  "images": [
+   "assets/images/blue_beach_club_1.jpg",
+   "assets/images/blue_beach_club_2.jpg"
+  ],
+  "sources": {
+   "description": "en.wikivoyage.org/wiki/Dahab (CC BY-SA)",
+   "coordinates": "openstreetmap.org",
+   "phone": "hotel website, checked 2026-12-08",
+   "email": "hotel website, checked 2026-12-08",
+   "images": "hotel website; URLs checked 2026-12-08"
+  },
+  "amenities": [
+   "Air conditioning",
+   "Pool",
+   "Diving trips",
+   "Restaurant",
+   "Sea view",
+   "Bar",
+   "Garden",
+   "Private bathroom"
+  ],
+  "type": "Hotel"
+ },
+ {
+  "name": "Bishbishi Garden Village",
+  "description": "38-room camp in Mashraba with single, double and triple rooms, some with private bathroom and A/C and some sharing. The palm-shaded garden holds a restaurant and there is a travel desk, lockers and snorkelling gear to rent. Breakfast can be taken at the Shams and Funny Mummy restaurants nearby for about EUR 2.",
+  "address": "Mashraba St",
+  "phone": null,
+  "email": "rooms@bishbishi.com",
+  "website": null,
+  "price_range": null,
+  "latitude": 28.491162,
+  "longitude": 34.515223,
+  "images": [
+   "assets/images/bishbishi_garden_village_1.jpg",
+   "assets/images/bishbishi_garden_village_2.jpg"
+  ],
+  "amenities": [
+   "Garden",
+   "Restaurant",
+   "Wi-Fi",
+   "24-hour reception",
+   "Luggage storage",
+   "Snorkelling gear rental"
+  ],
+  "type": "Camp",
+  "sources": {
+   "description": "hostelworld.com property page (About section), 2026-12-09",
+   "coordinates": "Google Maps place 'Bishbishi Garden Village'",
+   "email": "hostelworld property page",
+   "price": "not verified: booking/hostelworld rates are behind a date search",
+   "images": "hostelworld property photos (property-uploaded); downloaded 2026-12-09"
+  }
+ },
+ {
+  "name": "Dolphin Camp",
+  "description": "Beachfront camp on El Mashraba street with ground-floor rooms that each have their own entrance, terrace, air conditioning and private bathroom. There is a private beach area, outdoor seating with barbecue, free parking on site and free Wi-Fi throughout.",
+  "address": "El Mashraba St",
+  "phone": null,
+  "email": null,
+  "website": null,
+  "price_range": null,
+  "latitude": 28.4935737,
+  "longitude": 34.5171105,
+  "images": [
+   "assets/images/dolphin_camp_1.jpg",
+   "assets/images/dolphin_camp_2.jpg"
+  ],
+  "amenities": [
+   "Air conditioning",
+   "Private bathroom",
+   "Beachfront",
+   "Free Wi-Fi",
+   "Terrace",
+   "Barbecue",
+   "Free parking"
+  ],
+  "type": "Camp",
+  "sources": {
+   "description": "booking.com property description, 2026-12-09",
+   "coordinates": "Google Maps place 'Dolphin Camp'",
+   "phone": "not verified",
+   "price": "not verified: booking.com rates are behind a date search",
+   "images": "booking.com property photos (property-uploaded); downloaded 2026-12-09"
+  }
+ },
+ {
+  "name": "Marine Garden Camp",
+  "description": "Small camp on Lighthouse Road with air-conditioned rooms that have balconies and private bathrooms, set around a garden with an outdoor fireplace and a shared kitchenette. The beach is directly in front of the property and the Lighthouse dive sites are a short walk away.",
+  "address": "Lighthouse Rd",
+  "phone": null,
+  "email": null,
+  "website": null,
+  "price_range": null,
+  "latitude": 28.5001373,
+  "longitude": 34.5201301,
+  "images": [
+   "assets/images/marine_garden_camp_1.jpg",
+   "assets/images/marine_garden_camp_2.jpg"
+  ],
+  "amenities": [
+   "Air conditioning",
+   "Private bathroom",
+   "Beachfront",
+   "Garden",
+   "Free Wi-Fi",
+   "Kitchenette",
+   "Washing machine",
+   "Terrace"
+  ],
+  "type": "Camp",
+  "sources": {
+   "description": "booking.com property description, 2026-12-09",
+   "coordinates": "Google Maps place 'Marine Garden Camp' (OSM also maps the camp site here)",
+   "phone": "not verified",
+   "price": "not verified: booking.com rates are behind a date search",
+   "images": "booking.com property photos (property-uploaded); downloaded 2026-12-09"
+  }
+ },
+ {
+  "name": "Miramar Camp",
+  "description": "Camp on Mashraba Street with air-conditioned family rooms, private bathrooms and either garden or mountain views. There is a shared kitchen, a sun terrace, free on-site parking and a 24-hour desk; the beach is about a 13-minute walk away.",
+  "address": "Mashraba St",
+  "phone": null,
+  "email": null,
+  "website": null,
+  "price_range": null,
+  "latitude": 28.4935592,
+  "longitude": 34.5160872,
+  "images": [
+   "assets/images/miramar_camp_1.jpg",
+   "assets/images/miramar_camp_2.jpg",
+   "assets/images/miramar_camp_3.jpg"
+  ],
+  "amenities": [
+   "Air conditioning",
+   "Private bathroom",
+   "Shared kitchen",
+   "Free Wi-Fi",
+   "Sun terrace",
+   "Free parking",
+   "24-hour reception"
+  ],
+  "type": "Camp",
+  "sources": {
+   "description": "booking.com property description, 2026-12-09",
+   "coordinates": "Google Maps place 'Miramar Camp Dahab'",
+   "phone": "not verified",
+   "price": "not verified: booking.com rates are behind a date search",
+   "images": "booking.com property photos (property-uploaded); downloaded 2026-12-09"
+  }
+ },
+ {
+  "name": "Red Rock Apartments",
+  "description": "Four furnished two-bedroom apartments in the quiet Assalah Beach residential area, about 20 metres from the beach. Each has a full kitchen with gas oven, fridge freezer and washing machine, air conditioning throughout, and shares an infinity pool and a roof terrace with a covered seating area and barbecue.",
+  "address": "Beach Street, Assalah",
+  "phone": "+20 1008884980",
+  "email": "info@redrockapartmentsdahab.com",
+  "website": "https://www.redrockapartmentsdahab.com/",
+  "price_range": null,
+  "latitude": 28.5125828,
+  "longitude": 34.5148405,
+  "images": [
+   "assets/images/red_rock_apartments_1.jpg",
+   "assets/images/red_rock_apartments_2.jpg",
+   "assets/images/red_rock_apartments_3.jpg"
+  ],
+  "amenities": [
+   "Air conditioning",
+   "Pool",
+   "Kitchen",
+   "Washing machine",
+   "Free Wi-Fi",
+   "Roof terrace",
+   "Barbecue",
+   "Sea view"
+  ],
+  "type": "Apartments",
+  "sources": {
+   "description": "redrockapartmentsdahab.com and booking.com property page, 2026-12-09",
+   "coordinates": "Google Maps place 'Red Rock Apartments, Dahab'",
+   "phone": "property website (Egypt mobile; the site also lists a UK mobile +44 7739595166)",
+   "email": "property website",
+   "price": "not verified: no rate published on the site or booking page without dates",
+   "images": "booking.com property photos (property-uploaded); downloaded 2026-12-09"
+  }
+ },
+ {
+  "name": "Dar Dahab Apartments",
+  "description": "Studios, one-bedroom and two-bedroom serviced apartments on Dar Dahab Street in Assalah, all with a fully equipped kitchen, air conditioning, satellite TV and private bathroom. The sea-front apartments have a balcony over the beach.",
+  "address": "Dar Dahab Street, Assalah",
+  "phone": "+20 10 6789 4913",
+  "email": "info@dardahab.com",
+  "website": "https://dardahab.com/",
+  "price_range": "Studio from EUR 85, one-bedroom from EUR 120, two-bedroom from EUR 120",
+  "latitude": 28.5129852,
+  "longitude": 34.5153941,
+  "images": [
+   "assets/images/dar_dahab_apartments_1.jpg",
+   "assets/images/dar_dahab_apartments_2.jpg",
+   "assets/images/dar_dahab_apartments_3.jpg"
+  ],
+  "amenities": [
+   "Air conditioning",
+   "Kitchen",
+   "Private bathroom",
+   "Free Wi-Fi",
+   "Satellite TV",
+   "Sea view",
+   "Balcony"
+  ],
+  "type": "Apartments",
+  "sources": {
+   "description": "dardahab.com 'The Apartments' page, 2026-12-09",
+   "coordinates": "Google Maps place 'Dar Dahab', Dar St, Assalah. The site gives the street only, so this pin is a best match on street name and area, not a confirmed door",
+   "phone": "dardahab.com contact block",
+   "email": "dardahab.com contact block",
+   "price": "dardahab.com ('Price starts at ...', low season)",
+   "images": "dardahab.com property photos; downloaded 2026-12-09"
+  }
+ },
+ {
+  "name": "Eel Garden Holiday Flats",
+  "description": "Two-bedroom holiday flats built by Dive Urge in the Eel Garden area, one minute's walk from the sea front. Each flat has a living area, a kitchenette with full-size fridge, hob, microwave, kettle, toaster and washing machine, a shower room and a first-floor balcony with views of the mountains and the sea.",
+  "address": "Talat Harb St, Eel Garden",
+  "phone": "+20 155 051 8038",
+  "email": "info@dive-urge.com",
+  "website": "https://dive-urge.com/flats/",
+  "price_range": null,
+  "latitude": 28.5035537,
+  "longitude": 34.5184659,
+  "images": [
+   "assets/images/eel_garden_holiday_flats_1.jpg",
+   "assets/images/eel_garden_holiday_flats_2.jpg",
+   "assets/images/eel_garden_holiday_flats_3.jpg"
+  ],
+  "amenities": [
+   "Kitchen",
+   "Washing machine",
+   "Private balcony",
+   "Living area",
+   "Microwave"
+  ],
+  "type": "Apartments",
+  "sources": {
+   "description": "dive-urge.com/flats/ page, 2026-12-09",
+   "coordinates": "Google Maps place 'Eel Garden Holiday Flats'",
+   "phone": "dive-urge.com contact block (same office as Dive Urge)",
+   "email": "dive-urge.com contact block",
+   "price": "not verified: no rate published on the flats page",
+   "images": "dive-urge.com flats gallery (photos credited to Kjeld Friis / Lynne Helal); downloaded 2026-12-09"
+  }
+ },
+ {
+  "name": "Lagoon Villa Apartments",
+  "description": "Two self-catering apartments, Seahorse and Octopus, in a grassy garden with a shared outdoor jacuzzi and sun loungers, about three minutes' walk from the windsurf and kitesurf lagoon. Seahorse sleeps two and has a spa bath; Octopus has two bedrooms and sleeps four.",
+  "address": "Lagona area",
+  "phone": "+20 106 031 8900",
+  "email": "info@dahabholidays.com",
+  "website": "https://www.lagoon-villa-dahab.com/",
+  "price_range": "Seahorse apartment from EUR 60, Octopus apartment from EUR 75",
+  "latitude": 28.4820383,
+  "longitude": 34.4911544,
+  "images": [
+   "assets/images/lagoon_villa_apartments_1.jpg",
+   "assets/images/lagoon_villa_apartments_2.jpg",
+   "assets/images/lagoon_villa_apartments_3.jpg"
+  ],
+  "amenities": [
+   "Kitchen",
+   "Air conditioning",
+   "Jacuzzi",
+   "Garden",
+   "Barbecue",
+   "Private terrace"
+  ],
+  "type": "Apartments",
+  "sources": {
+   "description": "lagoon-villa-dahab.com and dahabholidays.com Lagoon Villa page, 2026-12-09",
+   "coordinates": "Google Maps place 'Lagoon Villa, Seahorse Apartment'",
+   "phone": "WhatsApp number published in the dahabholidays.com site header",
+   "email": "dahabholidays.com / lagoon-villa-dahab.com",
+   "price": "lagoon-villa-dahab.com ('from only EUR 60 / EUR 75 for the apartment per night')",
+   "images": "lagoon-villa-dahab.com property photos; downloaded 2026-12-09"
+  }
+ },
+ {
+  "name": "Inmo Divers Home",
+  "description": "Dive centre with its own hotel on the Mashraba seafront: 20 oriental-style standard rooms, 12 terrace rooms with sea view and 16 simple backpacker rooms sharing bathrooms. Rooms have fans, some can add air conditioning for a supplement, and courses and guided dives are booked through the same office.",
+  "address": "Mashraba St",
+  "phone": "+20 69 3640370",
+  "email": "inmo@inmodivers.de",
+  "website": "https://www.inmodivers.de/",
+  "price_range": null,
+  "latitude": 28.4889529,
+  "longitude": 34.5154381,
+  "images": [
+   "assets/images/inmo_divers_home_1.jpg",
+   "assets/images/inmo_divers_home_2.jpg",
+   "assets/images/inmo_divers_home_3.jpg"
+  ],
+  "amenities": [
+   "Dive centre",
+   "Diving courses",
+   "Sea view",
+   "Terrace",
+   "Fan",
+   "Private bathroom"
+  ],
+  "type": "Dive centre",
+  "sources": {
+   "description": "inmodivers.de rooms and hotel pages, 2026-12-09",
+   "coordinates": "Google Maps place 'Inmo Divers Home' (OSM hotel node agrees)",
+   "phone": "inmodivers.de contact page (also hotline/WhatsApp 0020-10000-87382)",
+   "email": "inmodivers.de contact page",
+   "price": "not verified: no rate published on the site",
+   "images": "inmodivers.de rooms gallery. Photos are the property's own but only 300 px wide; downloaded 2026-12-09"
+  }
+ },
+ {
+  "name": "Dive Urge",
+  "description": "Five-star PADI dive centre with a small eco hotel of domed rooms a few steps from its own beach in Eel Garden, plus a restaurant on the sand. Rooms are simple and comfortable, and courses and guided shore dives run from the same site.",
+  "address": "El Melal St, Eel Garden",
+  "phone": "+20 155 051 8038",
+  "email": "info@dive-urge.com",
+  "website": "https://dive-urge.com/",
+  "price_range": null,
+  "latitude": 28.5058966,
+  "longitude": 34.5195658,
+  "images": [
+   "assets/images/dive_urge_1.jpg",
+   "assets/images/dive_urge_2.jpg",
+   "assets/images/dive_urge_3.jpg"
+  ],
+  "amenities": [
+   "Dive centre",
+   "Diving courses",
+   "Private beach",
+   "Restaurant",
+   "Garden",
+   "Free Wi-Fi"
+  ],
+  "type": "Dive centre",
+  "sources": {
+   "description": "dive-urge.com boutique eco hotel page, 2026-12-09",
+   "coordinates": "Google Maps place 'Dive Urge Hotel'",
+   "phone": "dive-urge.com contact block",
+   "email": "dive-urge.com contact block",
+   "price": "not verified: room rates are not published on the site",
+   "images": "dive-urge.com property photos; downloaded 2026-12-09"
+  }
+ },
+ {
+  "name": "Sunsplash Divers",
+  "description": "Small hotel and PADI dive centre in Mashraba with 18 rooms: 13 comfort rooms with air conditioning and private bathroom, and 5 cheaper standard rooms sharing a bathroom. The dive centre sits on the hotel grounds and the restaurant serves Egyptian and European food.",
+  "address": "Mashraba",
+  "phone": "+20 69 3640932",
+  "email": "info@sunsplash-divers.com",
+  "website": "https://www.sunsplash-divers.com/",
+  "price_range": "Comfort double B&B EUR 36, single B&B EUR 55, family room B&B EUR 48",
+  "latitude": 28.4869422,
+  "longitude": 34.5148124,
+  "images": [
+   "assets/images/sunsplash_divers_1.jpg",
+   "assets/images/sunsplash_divers_2.jpg",
+   "assets/images/sunsplash_divers_3.jpg"
+  ],
+  "amenities": [
+   "Dive centre",
+   "Diving courses",
+   "Restaurant",
+   "Air conditioning",
+   "Private bathroom",
+   "Garden",
+   "Free Wi-Fi"
+  ],
+  "type": "Dive centre",
+  "sources": {
+   "description": "sunsplash-divers.com hotel page, 2026-12-09",
+   "coordinates": "Google Maps place 'Sunsplash Divers Hotel' (OSM node agrees)",
+   "phone": "sunsplash-divers.com contact page (mobile +20 10 06604511 also listed)",
+   "email": "sunsplash-divers.com contact page",
+   "price": "sunsplash-divers.com room price list (EUR, per night, breakfast included)",
+   "images": "sunsplash-divers.com property photos; downloaded 2026-12-09"
+  }
+ },
+ {
+  "name": "Desert Divers",
+  "description": "PADI 5-star dive resort between the Lighthouse and Eel Garden with 32 rooms on site: a simple three-star Bedouin-style hotel with sea-view rooms, a pool and breakfast included, plus cheaper backpacker rooms at its Sindbad camp nearby. The centre runs courses, guided dives, camel dive safaris and desert trips.",
+  "address": "El Malal Beach Street",
+  "phone": "+20 1004040181",
+  "email": "info@desert-divers.com",
+  "website": "https://desert-divers.com/",
+  "price_range": "Sea-view double B&B EUR 95, single EUR 70, triple EUR 135",
+  "latitude": 28.5018862,
+  "longitude": 34.5204701,
+  "images": [
+   "assets/images/desert_divers_1.jpg",
+   "assets/images/desert_divers_2.jpg",
+   "assets/images/desert_divers_3.jpg"
+  ],
+  "amenities": [
+   "Dive centre",
+   "Diving courses",
+   "Pool",
+   "Sea view",
+   "Air conditioning",
+   "Breakfast included"
+  ],
+  "type": "Dive centre",
+  "sources": {
+   "description": "desert-divers.com accommodation page and PADI Travel resort listing, 2026-12-09",
+   "coordinates": "Google Maps place 'Desert Divers Dahab' (OSM dive centre node agrees)",
+   "phone": "desert-divers.com contact page (also WhatsApp on the same number)",
+   "email": "desert-divers.com contact page",
+   "price": "desert-divers.com accommodation page (3-star sea-view rooms)",
+   "images": "desert-divers.com accommodation page photos of their on-site hotel; two only, downloaded 2026-12-09"
+  }
+ },
+ {
+  "name": "Daniela Diving Resort",
+  "description": "Beachfront hotel and PADI 5-star dive centre about 3 km north of Dahab, with 40 rooms in Arabesque-style buildings facing a house reef and a 130-metre private beach. The dive centre is on site, and there is a pool, pool bar and billiards.",
+  "address": "43 Blue Hole Road",
+  "phone": null,
+  "email": "hala@daniela-hotels.com",
+  "website": "https://www.daniela-hotels.com/",
+  "price_range": "Sea-view double EUR 76, single EUR 60 (taxes included)",
+  "latitude": 28.5366667,
+  "longitude": 34.5155556,
+  "images": [
+   "assets/images/daniela_diving_resort_1.jpg",
+   "assets/images/daniela_diving_resort_2.jpg",
+   "assets/images/daniela_diving_resort_3.jpg"
+  ],
+  "amenities": [
+   "Dive centre",
+   "Diving courses",
+   "Pool",
+   "Private beach",
+   "Sea view",
+   "Air conditioning",
+   "Pool bar"
+  ],
+  "type": "Dive centre",
+  "sources": {
+   "description": "daniela-hotels.com home and about pages, 2026-12-09",
+   "coordinates": "Google Maps place 'Daniela Diving Resort Dahab'",
+   "phone": "not verified: the property's own site does not publish one; an aggregator listing shows +20 237 486 712 but that is unconfirmed",
+   "email": "email address published in the site page source (daniela-hotels.com)",
+   "price": "daniela-hotels.com live room rates for a mid-December 2026 night",
+   "images": "booking.com property photos (property-uploaded); downloaded 2026-12-09"
+  }
+ }
+]
