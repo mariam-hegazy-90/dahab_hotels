@@ -52,19 +52,35 @@ connection, so they keep their own error state and retry.
 
 ## Screenshots
 
-> Add your own screenshots before you submit. Run the app, take a screenshot of
-> each screen, save the files in `docs/screenshots/`, then replace the text
-> below with `![Onboarding](docs/screenshots/onboarding.png)` and so on.
 
-| Screen | What to capture |
-| --- | --- |
-| Onboarding | the first slide with the "Next" button |
-| Sign up | the form with one validation error showing |
-| Home | the search field, the chips and the first cards |
-| Details | the big photo, price and services |
-| Map | the photo pins and a route |
-| Favourites | the grid of saved places |
-| Profile | the name, email, phone and the log out button |
+### Onboarding
+![Onboarding](<docs/screenshots/localhost_54985_.png>)
+The first slide, with Skip in the corner and Next at the bottom.
+
+### Sign up
+![Sign up](<docs/screenshots/localhost_63229_.png>)
+Name, email and phone, each with its own validation message.
+
+### Home
+![Home](<docs/screenshots/localhost_63229_ (1).png>)
+The search field, the chips, the type tabs and the Top picks cards.
+
+### Details
+![Details](<docs/screenshots/localhost_63229_ (2).png>)
+The photo gallery, the price, the services and the contact rows.
+
+### Map
+![Map](<docs/screenshots/localhost_63229_ (3).png>)
+All 35 places as photo pins, with the route line to one of them.
+
+### Favourites
+![Favourites](<docs/screenshots/localhost_63229_ (4).png>)
+The places saved with the heart.
+
+### Profile
+![Profile](<docs/screenshots/localhost_63229_ (5).png>)
+The signed-in person, My bookings and Log out.
+
 
 ## Packages used
 
