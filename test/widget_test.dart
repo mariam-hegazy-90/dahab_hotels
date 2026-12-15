@@ -1,30 +1,30 @@
-// This is a basic Flutter widget test.
-//
-// To perform an interaction with a widget in your test, use the WidgetTester
-// utility in the flutter_test package. For example, you can send tap and scroll
-// gestures. You can also use WidgetTester to find child widgets in the widget
-// tree, read text, and verify that the values of widget properties are correct.
-
-import 'package:flutter/material.dart';
+import 'package:dahab_hotels/models/hotel.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:dahab_hotels/main.dart';
-
 void main() {
-  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
-    // Build our app and trigger a frame.
-    await tester.pumpWidget(const MyApp());
+  test('Hotel.fromJson reads the fields the app uses', () {
+    final hotel = Hotel.fromJson(<String, dynamic>{
+      'name': 'Bedouin Lodge Hotel',
+      'type': 'Hotel',
+      'price_range': '300 - 600 EGP',
+      'latitude': 28.5,
+      'longitude': 34.5,
+      'images': <String>['assets/images/1.jpg', 'assets/images/2.jpg'],
+      'amenities': <String>['Breakfast', 'Wi-Fi'],
+    });
 
-    // Verify that our counter starts at 0.
-    expect(find.text('0'), findsOneWidget);
-    expect(find.text('1'), findsNothing);
+    expect(hotel.name, 'Bedouin Lodge Hotel');
+    expect(hotel.priceRange, '300 - 600 EGP');
+    expect(hotel.image, 'assets/images/1.jpg');
+    expect(hotel.hasLocation, isTrue);
+    expect(hotel.amenities, hasLength(2));
+  });
 
-    // Tap the '+' icon and trigger a frame.
-    await tester.tap(find.byIcon(Icons.add));
-    await tester.pump();
+  test('a place with no photo and no pin still loads', () {
+    final hotel = Hotel.fromJson(<String, dynamic>{'name': 'Camp'});
 
-    // Verify that our counter has incremented.
-    expect(find.text('0'), findsNothing);
-    expect(find.text('1'), findsOneWidget);
+    expect(hotel.image, '');
+    expect(hotel.hasLocation, isFalse);
+    expect(hotel.amenities, isEmpty);
   });
 }
