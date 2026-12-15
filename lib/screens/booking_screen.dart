@@ -111,7 +111,10 @@ class _BookingScreenState extends ConsumerState<BookingScreen> {
       context: context,
       builder: (dialogContext) => AlertDialog(
         title: const Text('Booking saved'),
-        content: Text('${booking.hotelName}\n${booking.summary}'),
+        content: Text(
+          '${booking.hotelName}\n${booking.summary}\n\n'
+          'اتسجل على جهازك كحجز تجريبي — مفيش حجز فعلي اتبعت للفندق.',
+        ),
         actions: <Widget>[
           TextButton(
             onPressed: () => Navigator.of(dialogContext).pop(),
@@ -176,7 +179,8 @@ class _BookingScreenState extends ConsumerState<BookingScreen> {
                 ),
                 const SizedBox(height: 14),
                 const Text(
-                  'No payment here. The booking is only saved on your phone.',
+                  'حجز تجريبي: بيتسجل على الجهاز بس ومفيش حجز فعلي بيتبعت للفندق.',
+                  textAlign: TextAlign.right,
                   style: AppTextStyles.label,
                 ),
                 const SizedBox(height: 16),

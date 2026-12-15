@@ -21,47 +21,64 @@ class BookingsScreen extends ConsumerWidget {
                 icon: Icons.event_note_outlined,
                 message: 'No bookings yet. Open a hotel and tap Book.',
               )
-            : ListView.builder(
-                padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
-                itemCount: bookings.length,
-                itemBuilder: (context, index) {
-                  final booking = bookings[index];
-                  return Card(
-                    elevation: 0,
-                    color:
-                        Theme.of(context).colorScheme.surfaceContainerHighest,
-                    margin: const EdgeInsets.only(bottom: 10),
-                    child: ListTile(
-                      leading: const Icon(
-                        Icons.event_available,
-                        color: AppColors.brand,
-                      ),
-                      title: Text(
-                        booking.hotelName,
-                        style: AppTextStyles.cardTitle,
-                      ),
-                      subtitle: Text(
-                        '${booking.summary}\n'
-                        'Check-out ${booking.departureLabel}',
-                        style: AppTextStyles.caption,
-                      ),
-                      isThreeLine: true,
-                      trailing: IconButton(
-                        tooltip: 'Cancel booking',
-                        icon: const Icon(Icons.delete_outline),
-                        onPressed: () async {
-                          await ref
-                              .read(bookingsProvider.notifier)
-                              .cancel(booking.id);
-                          if (!context.mounted) return;
-                          ScaffoldMessenger.of(context).showSnackBar(
-                            const SnackBar(content: Text('Booking cancelled')),
-                          );
-                        },
-                      ),
+            : Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: <Widget>[
+                  const Padding(
+                    padding: EdgeInsets.fromLTRB(16, 8, 16, 6),
+                    child: Text(
+                      'حجز تجريبي: بيتسجل على الجهاز بس ومفيش حجز فعلي بيتبعت للفندق.',
+                      textAlign: TextAlign.right,
+                      style: AppTextStyles.label,
                     ),
-                  );
-                },
+                  ),
+                  Expanded(
+                    child: ListView.builder(
+                      padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
+                      itemCount: bookings.length,
+                      itemBuilder: (context, index) {
+                        final booking = bookings[index];
+                        return Card(
+                          elevation: 0,
+                          color: Theme.of(context)
+                              .colorScheme
+                              .surfaceContainerHighest,
+                          margin: const EdgeInsets.only(bottom: 10),
+                          child: ListTile(
+                            leading: const Icon(
+                              Icons.event_available,
+                              color: AppColors.brand,
+                            ),
+                            title: Text(
+                              booking.hotelName,
+                              style: AppTextStyles.cardTitle,
+                            ),
+                            subtitle: Text(
+                              '${booking.summary}\n'
+                              'Check-out ${booking.departureLabel}',
+                              style: AppTextStyles.caption,
+                            ),
+                            isThreeLine: true,
+                            trailing: IconButton(
+                              tooltip: 'Cancel booking',
+                              icon: const Icon(Icons.delete_outline),
+                              onPressed: () async {
+                                await ref
+                                    .read(bookingsProvider.notifier)
+                                    .cancel(booking.id);
+                                if (!context.mounted) return;
+                                ScaffoldMessenger.of(context).showSnackBar(
+                                  const SnackBar(
+                                      content: Text('Booking cancelled')),
+                                );
+                              },
+                            ),
+                          ),
+                        );
+                      },
+                    ),
+                  ),
+                ],
               ),
       ),
     );
